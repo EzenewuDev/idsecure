@@ -6,7 +6,6 @@ import {
   Globe, 
   Eye, 
   CreditCard,
-  Lock,
   CheckCircle,
   ArrowRight,
   Zap,

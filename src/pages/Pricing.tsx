@@ -5,8 +5,7 @@ import {
   ArrowRight,
   HelpCircle,
   Zap,
-  Menu,
-  Building2
+  Menu
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useState } from 'react'

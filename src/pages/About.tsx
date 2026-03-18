@@ -1,15 +1,13 @@
 import { 
   Shield, 
+  CheckCircle, 
+  ArrowRight, 
+  Globe,
+  Award,
   Target,
   Users,
-  Award,
-  Globe,
-  ArrowRight,
-  Linkedin,
-  Twitter,
   Menu,
-  X,
-  CheckCircle
+  X
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
